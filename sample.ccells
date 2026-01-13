@@ -1,0 +1,13 @@
+CCELLS 1
+# Sample spreadsheet
+0 0 TEXT "Name" STYLE=none
+0 1 TEXT "Age" STYLE=none
+0 2 TEXT "Score" STYLE=none
+1 0 TEXT "Alice" STYLE=none
+1 1 INT 30 STYLE=none
+1 2 FLOAT 95.5 STYLE=none
+2 0 TEXT "Bob" STYLE=none
+2 1 INT 25 STYLE=none
+2 2 FLOAT 87.3 STYLE=none
+3 0 TEXT "Active" STYLE=none
+3 1 BOOL true STYLE=none
